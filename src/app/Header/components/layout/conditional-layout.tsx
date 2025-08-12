@@ -98,9 +98,9 @@ export const Footer = () => {
               <div>
                 <div className="flex items-center space-x-2 mb-4">
                   <div className="w-8 h-8 bg-gradient-to-br from-[#C99F72] to-[#F2CF05] rounded-lg flex items-center justify-center">
-                    <span className="text-black font-bold text-lg">E</span>
+                    <span className="text-black font-bold text-lg">H</span>
                   </div>
-                  <span className="text-xl font-bold text-white">E-Shop</span>
+                  <span className="text-xl font-bold text-white">HGT</span>
                 </div>
                 <p className="text-gray-300 text-sm leading-relaxed">
                   Votre destination privilégiée pour des produits de qualité exceptionnelle. 
