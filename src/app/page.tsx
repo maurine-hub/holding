@@ -1,10 +1,8 @@
 import Image from "next/image";
-import Navbar from "./Header/components/navbar";
 
 export default function Home() {
   return (
-    <div className="">
-      <Navbar />
+    <div className="p-64">
       Site officiel
     </div>
   );
