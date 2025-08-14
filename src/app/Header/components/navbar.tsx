@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ShoppingCart, Menu, X, User, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
@@ -47,11 +48,7 @@ export const Navbar = () => {
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-            <div className="w-24 h-8 bg-gradient-to-br from-[#C99F72] to-[#F2CF05] rounded-lg flex items-center justify-center">
-            <span className="text-xl lg:text-2xl font-bold text-white">
-              HGT
-            </span>
-            </div>
+            <Image src="/images/logo.jpg" alt="HGT Holding" width={90} height={90} />
           </Link>
 
           {/* Desktop Navigation */}
