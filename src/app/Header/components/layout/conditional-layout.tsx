@@ -78,7 +78,7 @@ export const Footer = () => {
   ];
 
   return (
-    <footer className="relative bg-black">
+    <footer className="relative bg-black mt-16">
       {/* Image de fond avec overlay */}
       <div 
         className="absolute inset-0 opacity-20 bg-cover bg-center bg-no-repeat"

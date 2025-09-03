@@ -1,10 +1,11 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, use } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ShoppingCart, Menu, X, User, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
 import {
   Sheet,
   SheetContent,
@@ -13,11 +14,13 @@ import {
   SheetTitle,
   SheetTrigger,
 } from '@/components/ui/sheet';
+import { usePathname } from 'next/navigation';
 
 export const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [cartCount, setCartCount] = useState(3); // Exemple avec 3 articles dans le panier
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -48,7 +51,7 @@ export const Navbar = () => {
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-            <Image src="/images/logo.jpg" alt="HGT Holding" width={90} height={90} />
+            <Image src="/images/logo.jpg" alt="HGT Holding" width={60} height={60} />
           </Link>
 
           {/* Desktop Navigation */}
@@ -57,23 +60,27 @@ export const Navbar = () => {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-black hover:text-[#C99F72] transition-colors duration-200 font-medium relative group"
+                className={ `${pathname === link.href? "text-[#C99F72]" : "text-black" }  hover:text-[#C99F72] transition-colors duration-200 font-medium relative group`}
               >
                 {link.label}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-[#C99F72] to-[#F2CF05] transition-all duration-300 group-hover:w-full"></span>
+                <span className={`${pathname === link.href? "bg-gradient-to-r from-[#C99F72] to-[#F2CF05] w-full" : "w-0" } absolute -bottom-1 left-0 h-0.5 transition-all duration-300 group-hover:w-full`}></span>
               </Link>
             ))}
           </div>
 
           {/* Desktop Actions */}
           <div className="hidden lg:flex items-center space-x-4">
+            <div className='relative'>
+            <Input placeholder="Rechercher..." className=" w-full outline-none  " />
             <Button
               variant="ghost"
               size="icon"
-              className="text-black hover:text-[#C99F72] hover:bg-[#C99F72]/10"
+              className="absolute right-0 top-0  text-[#C99F72] bg-[#C99F72]/10"
             >
               <Search className="h-5 w-5" />
             </Button>
+
+            </div>
             
             {/* <Button
               variant="ghost"
@@ -111,7 +118,7 @@ export const Navbar = () => {
               <Search className="h-5 w-5" />
             </Button>
             
-            <Button
+            {/* <Button
               variant="ghost"
               size="icon"
               className="text-black hover:text-[#C99F72] hover:bg-[#C99F72]/10 relative"
@@ -122,7 +129,7 @@ export const Navbar = () => {
                   {cartCount}
                 </span>
               )}
-            </Button>
+            </Button> */}
 
             {/* Mobile Menu */}
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
@@ -156,13 +163,13 @@ export const Navbar = () => {
                   ))}
                   
                   <div className="pt-4 space-y-4">
-                    <Button
+                    {/* <Button
                       variant="outline"
                       className="w-full justify-start border-[#C99F72] text-[#C99F72] hover:bg-[#C99F72]/10"
                     >
                       <User className="h-4 w-4 mr-2" />
                       Mon Compte
-                    </Button>
+                    </Button> */}
                     
                     <Button className="w-full bg-gradient-to-r from-[#C99F72] to-[#F2CF05] hover:from-[#C99F72]/90 hover:to-[#F2CF05]/90 text-black font-medium">
                       Contact

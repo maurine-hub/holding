@@ -53,7 +53,7 @@ export const Hero = () => {
         <div className="relative flex items-center w-full lg:w-[55%] min-h-[500px] lg:min-h-screen">
           
           {/* Container principal de l'image */}
-          <div className="relative h-[500px] lg:h-[80vh] w-full max-w-2xl mx-auto lg:mx-0 lg:ml-8">
+          <div className="relative h-[400px] lg:h-[80vh] w-full max-w-2xl mx-auto lg:mx-0 lg:ml-8">
             
             {/* Cadre avec bordure sophistiquée */}
             <div className="absolute inset-4 bg-gradient-to-br from-[#C99F72]/10 to-[#F2CF05]/10 rounded-[60px] backdrop-blur-sm border border-white/20 shadow-2xl" />
