@@ -20,6 +20,9 @@ const buttonVariants = cva(
         ghost:
           "hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50",
         link: "text-primary underline-offset-4 hover:underline",
+        chestnut: "border-1 border-[#C99F72] text-[#C99F72] hover:bg-[#C99F72] hover:text-white px-8 py-3 rounded-full transition-all duration-200",
+        gold: "bg-gradient-to-r from-[#C99F72] to-[#F2CF05] hover:from-[#C99F72]/90 hover:to-[#F2CF05]/90 text-black font-semibold px-8 py-3 rounded-full hover:shadow-xl transition-all duration-200 group"
+
       },
       size: {
         default: "h-9 px-4 py-2 has-[>svg]:px-3",

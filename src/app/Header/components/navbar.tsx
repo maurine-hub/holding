@@ -75,15 +75,15 @@ export const Navbar = () => {
               <Search className="h-5 w-5" />
             </Button>
             
-            <Button
+            {/* <Button
               variant="ghost"
               size="icon"
               className="text-black hover:text-[#C99F72] hover:bg-[#C99F72]/10"
             >
               <User className="h-5 w-5" />
-            </Button>
+            </Button> */}
 
-            <Button
+            {/* <Button
               variant="ghost"
               size="icon"
               className="text-black hover:text-[#C99F72] hover:bg-[#C99F72]/10 relative"
@@ -94,7 +94,7 @@ export const Navbar = () => {
                   {cartCount}
                 </span>
               )}
-            </Button>
+            </Button> */}
 
             <Button className="bg-gradient-to-r from-[#C99F72] to-[#F2CF05] hover:from-[#C99F72]/90 hover:to-[#F2CF05]/90 text-black font-medium px-6">
               Contact

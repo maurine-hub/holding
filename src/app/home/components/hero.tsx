@@ -33,16 +33,15 @@ export const Hero = () => {
           <div className="flex flex-col sm:flex-row gap-4 mb-8">
             <Button 
               size="lg"
-              className="bg-gradient-to-r from-[#C99F72] to-[#F2CF05] hover:from-[#C99F72]/90 hover:to-[#F2CF05]/90 text-black font-semibold px-8 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 group"
+              variant="gold"
             >
               Découvrir nos services
               <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
             </Button>
             
             <Button 
-              variant="outline"
+              variant="chestnut"
               size="lg"
-              className="border-2 border-[#C99F72] text-[#C99F72] hover:bg-[#C99F72] hover:text-white px-8 py-3 rounded-full transition-all duration-300"
             >
               Nous contacter
             </Button>
