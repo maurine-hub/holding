@@ -83,7 +83,7 @@ export const Footer = () => {
       <div 
         className="absolute inset-0 opacity-20 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: `url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2000&q=80')`
+          backgroundImage: `url('https://images.unsplash.com/photo-1683629357963-adf2b1fa9ad9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzZ8fGN1aXNpbmUlMjBmYWl0ZSUyMGF2ZWMlMjBtYXJicmV8ZW58MHx8MHx8fDA%3D')`
         }}
       />
       
