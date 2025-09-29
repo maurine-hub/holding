@@ -39,7 +39,7 @@ export const Advantage = () => {
   
 
   return (
-    <div className="bg-gray-100 py-12 px-4 flex flex-col justify-center items-center">
+    <div className="bg-[#c99f72]/15 py-12 px-4 flex flex-col justify-center items-center">
       <h1 className="text-2xl md:text-4xl font-bold mb-16">Pourquoi nous choisir ?</h1>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">  
         {advantages.map((advantage, index ) => (
