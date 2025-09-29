@@ -29,7 +29,7 @@ export const Service = () => {
     },
   ];
   return (
-    <div className="bg-gray-100 px-4 py-16">
+    <div className="bg-gray-100 px-4 py-16 ">
       <h1 className="text-2xl md:text-4xl font-bold mb-10 text-center ">
         Nos Services
       </h1>
@@ -64,8 +64,8 @@ export const Service = () => {
           </Card>
         ))}
       </div>
-      <div className="flex justify-center group mt-10">
-        <Button size="lg" variant="chestnut">
+      <div className="flex justify-center mt-10">
+        <Button size="lg" variant="chestnut" className="group">
           Voir plus
           <ArrowRight
             size={15}
