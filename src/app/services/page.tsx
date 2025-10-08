@@ -1,6 +1,7 @@
 import { HeroSection } from "@/components/heroSection";
 import { Introduction } from "./components/introduction";
 import { Prestations } from "./components/prestations";
+import { Requirements } from "./components/requirement";
 
 
 export default function Services() {
@@ -13,6 +14,7 @@ export default function Services() {
       />
       <Introduction />
       <Prestations />
+      <Requirements />
     </div>
   )
 }
