@@ -176,9 +176,9 @@ export const Introduction = () => {
 
       {/* Contenu principal */}
       <div className="max-w-3xl text-center space-y-6">
-        <h1 className="pb-2 font-black text-3xl md:text-4xl text-gray-800">
+        {/* <h1 className="pb-2 font-black text-3xl md:text-4xl text-gray-800">
           Nos engagements
-        </h1>
+        </h1> */}
         <p className="text-lg md:text-xl text-gray-700 leading-relaxed px-4">
           Chez <span className="text-[#F2CF05] font-semibold">Holding</span>, nous
           mettons notre savoir-faire au service de vos projets pour créer des
